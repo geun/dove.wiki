@@ -3,8 +3,9 @@
 - [vagrant](http://www.vagrantup.com/)
 - [virtual box](https://www.virtualbox.org/)
 
-## create vagrant.rb 
+## Create vagrant.rb 
 normally, vagrant has private key for connecting with SSL, so you should set ssh_options and enable `forward_agent` options
+path: `config/deploy/vagrant.rb`
 ``` ruby 
 set :ssh_options, {
     keys: %w(~/.vagrant.d/insecure_private_key),
