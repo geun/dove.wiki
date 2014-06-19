@@ -3,7 +3,17 @@
 - [vagrant](http://www.vagrantup.com/)
 - [virtual box](https://www.virtualbox.org/)
 
-## multiple machine in vagrant
+## create vagrant.rb 
+normally, vagrant has private key for connecting with SSL, so you should set ssh_options and enable `forward_agent` options
+``` ruby 
+set :ssh_options, {
+    keys: %w(~/.vagrant.d/insecure_private_key),
+    forward_agent: true,
+    auth_methods: %w(publickey)
+}
+```
+
+## Multiple machine in vagrant
 command : `vagrant ssh server_name`
 ### example
 if you define master server in '`Vagrantfile`
@@ -20,5 +30,10 @@ and connect to master like this
 vagrant ssh master 
 ```
 
+### Test
+run capistrano3 
+``` bash
+bundle exec cap vagrant utils:uptime
+```
 
 
