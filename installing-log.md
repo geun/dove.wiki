@@ -1,3 +1,6 @@
+it should ensure to setup service 
+
 1. set vagrant environments
-2. install nginx 
-3. 
+1. install java 
+1. install nginx 
+1. install 
